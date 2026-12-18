@@ -1,3 +1,8 @@
 name = "totp"
 main = "worker.js"
 compatibility_date = "2026-01-01"
+workers_dev = true
+
+routes = [
+  { pattern = "2fa.jinzechen.fun", custom_domain = true }
+]

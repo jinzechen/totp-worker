@@ -39,3 +39,8 @@ wrangler deploy
 ## 注意
 
 URL 里包含 TOTP secret，拿到链接的人就能生成该账号的 2FA 码，请勿公开传播。
+
+
+## 示例部署
+
+- https://2fa.jinzechen.fun/tok/<BASE32_SECRET>
